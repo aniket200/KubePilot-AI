@@ -22,15 +22,16 @@ KubePilot AI lets engineers, learners, and administrators inspect cluster state 
 - **Orchestration:** Kubernetes API / `kubectl`
 - **Frontend:** Streamlit
 
-apt update -y
-mkdir -p ~/KubePilot-AI/kubepilot_agent
-cd ~/KubePilot-AI
-apt install python3.12-venv
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py --server.address 0.0.0.0 --server.port 8501
+## Commands
 
+- apt update -y
+- mkdir -p ~/KubePilot-AI/kubepilot_agent
+- cd ~/KubePilot-AI
+- apt install python3.12-venv
+- python3 -m venv venv
+- source venv/bin/activate
+- pip install -r requirements.txt
+- streamlit run app.py --server.address 0.0.0.0 --server.port 8501
 
 
 ## Project Structure
